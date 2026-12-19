@@ -40,7 +40,7 @@ For this reason, I have named this text *Reflections on the Moon*. Now that I ha
 > 月よゝしよゝしと人のつけくれ  
 > 　　とまたいてやらぬ山影のいほ
 
-*"The moon is fair, the moon is fair," people tell me,  
+*"What a lovely moonlit night, what a lovely night," people tell me,  
 yet it has not yet risen above my hut in the mountain's shadow.*
 
 ---
